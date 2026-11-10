@@ -1,3 +1,19 @@
+# LegalThink — repository guide
+
+This repository contains material identifying [Marlon Kaulich's LegalThink](https://github.com/marlonka/LegalThink-KI-Intelligenz-f-r-Juristen) as its source. It concerns AI-assisted legal-document analysis. The original author's credit and MIT text are retained below.
+
+- [Package metadata](package.json)
+- [Application entry point](index.tsx)
+- [Upstream project](https://github.com/marlonka/LegalThink-KI-Intelligenz-f-r-Juristen)
+
+This portfolio does not claim original authorship of the application or independent confirmation of its advertised performance. It is separate from the private Legali project.
+
+## Inherited documentation
+
+The existing README, including its licence text, is preserved below. Portfolio navigation and attribution were added on 10 November 2026 with AI assistance.
+
+---
+
 <div align="center">
   <h1>LegalThink – KI-Intelligenz für Juristen ⚖️</h1>
   <p><strong>Vom 1x zum 10x Anwalt: KI-Vertragsanalyse und juristische Assistenz, maßgeschneidert für den deutschen Rechtsmarkt (BGB, DSGVO, UWG).</strong></p>
